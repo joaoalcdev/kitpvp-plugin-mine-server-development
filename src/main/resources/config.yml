@@ -1,0 +1,201 @@
+Items:
+  Kits:
+    Enabled: true
+    Name: '&aMeus Kits &7(Clique Direito)'
+    Material: CHEST
+    Slot: 0
+    Menu: true
+    Commands: []
+  Example:
+    Enabled: true
+    Name: '&aAnti-Kits &7(Clique Direito)' # name of the item
+    Material: ENDER_CHEST
+    Slot: 2
+    Commands:
+    - 'player: kp antikit'
+  ExampleTwo:
+    Enabled: true
+    Name: '&cEventos e Arenas &7(Clique Direito)' # name of the item
+    Material: COMPASS
+    Slot: 4
+    Commands:
+    - 'player: eventos'
+  Shop:
+    Enabled: true # whether the item is enabled
+    Name: '&aShop &7(Clique direito)' # name of the item
+    Material: CHEST_MINECART # material of the item
+    Slot: 6 # slot of the item, the 1st slot of a player's inventory is 0
+    Commands:
+    - 'player: shop'
+  Leave:
+    Enabled: true
+    Name: '&aRetornar ao lobby &7(Clique Direito)'
+    Material: BARRIER
+    Slot: 8
+    BungeeCord:
+      Server: Hub
+      Enabled: false
+    Velocity:
+      Server: lobby
+      Enabled: true
+    Commands:
+    - 'player: hub'
+    - 'player: lobby'
+Chat:
+  Format: '%level% &e%player% &f%message%'
+  Enabled: true
+Combat:
+  HitSound:
+    Sound: BLAZE_HIT
+    Pitch: 1
+    Enabled: true
+  ArrowHit:
+    Message: '%prefix% &b%player% &7is on &c%health%&7.'
+    Enabled: true
+  ArrowReturn:
+    ItemName: '&eReturnable Arrow'
+    NoSpace: '%prefix% &cYou must have at least one slot open in your inventory for
+      you to receive your arrow for your successful shot.'
+    Enabled: true
+    Count: 2
+Kill:
+  SoupReward:
+    NoSpace: '%prefix% &c%amount% soups could not be added to your full inventory.'
+    Amount: 1
+    Delay: 0
+    Enabled: false
+  Commands: []
+Death:
+  Title:
+    Title: '&c&lVOCÊ MORREU!'
+    Subtitle: '&7Você vai renascer em %seconds% segundos.'
+    Time: 5
+    Message: '%prefix% &7Renascendo...'
+  Sound:
+    Sound: AMBIENCE_THUNDER
+    Pitch: 1
+    Enabled: true
+  Commands: []
+  Messages:
+    Player: '%prefix% &b%victim% &7was killed by &b%killer% &7(&c%killer_health%&7).'
+    Shot: '%prefix% &b%victim% &7was shot by &b%killer% &7(&c%killer_health%&7).'
+    Fall: '%prefix% &b%victim% &7fell to their doom.'
+    Void: '%prefix% &b%victim% &7died from the void.'
+    Fire: '%prefix% &b%victim% &7died from fire.'
+    Explosion: '%prefix% &b%victim% &7blew up.'
+    Suicide: '%prefix% &b%victim% &7killed themselves.'
+    Unknown: '%prefix% &b%victim% &7died.'
+    Enabled: true
+Respawn:
+  Commands: []
+PlayerTracker:
+  Name: '&aPlayer Tracker'
+  Message: '&b&lJogador: &3%nearestplayer% &b&lDistância: &3%distance%'
+  NoneOnline: '&cNenhum jogador online'
+  TrackBelowY: 128
+  RefreshOnlyWhenHeld: true
+Soups:
+  Name: '&aEnsopado Regenerativo &7(Clique Direito)'
+  RegenAmount: 5
+  RemoveAfterUse: false
+  Lore:
+  - '&7Use para recuperar &avida&7.'
+  Sound: EAT
+  Pitch: 1
+  Enabled: true
+TNT:
+  Name: '&aThrowable TNT &7(Clique Direito)'
+  Enabled: true
+PreviewMenuBackArrowCommands:
+- 'player: kp menu'
+Commands:
+  Alias:
+    Spawn: true
+    Kit: true
+    Kits: true
+    Stats: true
+Storage:
+  Type: sqlite
+  MySQL:
+    Host: 127.0.0.1
+    Port: 3306
+    Database: kitpvp
+    Username: root
+    Password: password
+Arena:
+  ClearPotionEffectsOnJoin: true
+  ClearInventoryOnJoin: true
+  ClearInventoryOnLeave: true
+  ClearInventoryOnRespawn: true
+  ClearInventoryOnKit: true
+  ClearKitOnCommandSpawn: true
+  PreventBlockBreaking: true
+  PreventBlockPlacing: true
+  PreventItemDropping: false
+  PreventHunger: true
+  PreventItemDurabilityDamage: false
+  PreventChestOpen: false
+  PreventFallDamage: false
+  PreventDeathDrops: true
+  PreventArenaSignUseWithKit: true
+  KeepWeatherAtSunny: true
+  GiveItemsOnClear: true
+  GiveItemsOnRespawn: true
+  GiveItemsOnJoin: true
+  NoKitProtection: true
+  FancyDeath: true
+  ResetKillStreakOnLeave: true
+  ToSpawnOnJoin: true
+  DeathParticles: true
+  AbilitiesRequireKit: true
+  AddOverflowItemsOnKit: true
+  DropRemainingOverflowItemsOnKit: true
+  ResetMaxHealthOnDeath: true
+  AutoFillSoups: true            # Preencher slots vazios com sopas automaticamente
+  RecraftItems:
+    Enabled: true                # Adicionar itens de recraft nos slots 13-15
+    BowlSlot: 13                 # Slot para Bowl
+    BrownMushroomSlot: 14        # Slot para Cogumelo Marrom
+    RedMushroomSlot: 15          # Slot para Cogumelo Vermelho
+    Amount: 64                   # Quantidade de cada item
+Other:
+  AutomaticallyAddKitToMenu: true
+Spawn:
+  Time: 3
+  Enabled: true
+Arenas:
+  world:
+    '1':
+      World: world
+      X: -172
+      Y: 45
+      Z: -149
+      Yaw: 90.14798
+      Pitch: 1.7998128
+Stomper:
+  Radius: 5.0
+  DamageMultiplier: 1.0
+  CancelFallDamage: true
+  LaunchHeight: 3.5
+  Message: '%prefix% &7Você stompou &b%count% &7jogador(es) causando &c%damage% &7de dano!'
+  AntiKitMessage: '%prefix% &7Seu &bAnti-Stomper &7bloqueou o ataque de stomp!'
+  SneakBlockMessage: '%prefix% &7Você bloqueou o stomp agachando!'
+  Knockback:
+    Enabled: true
+    Strength: 0.5
+  Particles:
+    Enabled: true
+  Sound:
+    Sound: ENTITY_GENERIC_EXPLODE
+    Pitch: 1
+    Enabled: true
+AntiKit:
+  Messages:
+    Selected: '%prefix% &7Você selecionou &bAnti-%kit%&7. Agora você está imune às habilidades do &b%kit%&7!'
+    Removed: '%prefix% &7Você removeu &bAnti-%kit%&7. Você não está mais imune às habilidades do &b%kit%&7.'
+Regeneration:
+  Enabled: true                # Ativar sistema de regeneração customizada
+  BlockNaturalRegen: true      # Bloquear regeneração natural do Minecraft
+  Amount: 1.0                  # Quantidade de HP por ciclo (1 HP = 0.5 corações)
+  Interval: 30                 # Intervalo em ticks (30 ticks = 1.5 segundos)
+  MinHunger: 6                 # Nível mínimo de fome para regenerar (6 = 3 coxas)

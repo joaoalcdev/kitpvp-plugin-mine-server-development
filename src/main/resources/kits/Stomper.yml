@@ -1,0 +1,36 @@
+Kit:
+  Permission: kp.kit.stomper
+  Level: 0
+  Cooldown: 0
+Inventory:
+  Armor:
+    Helmet:
+      Name: '&7Stomper Helmet'
+      Material: IRON_HELMET
+      Enchantments:
+        PROTECTION_FALL: 4
+    Chestplate:
+      Name: '&7Stomper Chestplate'
+      Material: IRON_CHESTPLATE
+    Leggings:
+      Name: '&7Stomper Leggings'
+      Material: IRON_LEGGINGS
+    Boots:
+      Name: '&aStomper Boots &7(Caia nos jogadores!)'
+      Material: DIAMOND_BOOTS
+      Enchantments:
+        PROTECTION_FALL: 4
+  Items:
+    0:
+      Name: '&aEspada do Stomper'
+      Material: IRON_SWORD
+    8:
+      Name: '&aPlayer Tracker &7(Clique Direito)'
+      Material: COMPASS
+    Fill:
+      Name: '&aEnsopado Regenerativo &7(Clique Direito)'
+      Material: MUSHROOM_SOUP
+Effects:
+  JUMP:
+    Amplifier: 3
+    Duration: -1

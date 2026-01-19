@@ -1,0 +1,46 @@
+# Configuração do Menu de Anti-Kits
+# Jogadores podem selecionar anti-kits para ganhar imunidade contra habilidades específicas
+
+AntiKitMenu:
+  General:
+    Title: '&8&lAnti-Kits'
+    Size: 27
+  Items:
+    10:
+      Name: '&c&lAnti-Stomper %status%'
+      Material: LEATHER_BOOTS
+      ActiveMaterial: DIAMOND_BOOTS
+      AntiKit: Stomper
+      Lore:
+        - '&7Garante imunidade contra o kit &bStomper&7.'
+        - ' '
+        - '&7Quando ativo, você não receberá'
+        - '&7dano de ataques de stomp.'
+        - ' '
+        - '&eDica: Segure SHIFT enquanto está sendo'
+        - '&estompado para bloquear o ataque mesmo sem isso!'
+        - ' '
+        - '&eClique para ativar.'
+      ActiveLore:
+        - '&7Garante imunidade contra o kit &bStomper&7.'
+        - ' '
+        - '&a&lVocê está atualmente imune a stomps!'
+        - ' '
+        - '&eClique para desativar.'
+    13:
+      Name: '&e&lInformações'
+      Material: BOOK
+      Lore:
+        - '&7Anti-Kits fornecem imunidade'
+        - '&7contra habilidades específicas de kits.'
+        - ' '
+        - '&7Selecione um anti-kit para alternar'
+        - '&7seu status de imunidade.'
+        - ' '
+        - '&eDica: Você também pode segurar SHIFT'
+        - '&epara bloquear alguns ataques!'
+    22:
+      Name: '&c&lFechar'
+      Material: BARRIER
+      Lore:
+        - '&7Clique para fechar o menu.'

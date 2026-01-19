@@ -1,0 +1,35 @@
+# Configuração do Anti-Kit Stomper
+# Este arquivo define as propriedades do Anti-Stomper
+
+AntiKit:
+  # Nome do kit que este anti-kit protege
+  TargetKit: Stomper
+  
+  # Permissão necessária para usar este anti-kit
+  Permission: kp.antikit.stomper
+  
+  # Nível mínimo necessário (0 = sem requisito)
+  Level: 0
+  
+  # Descrição do anti-kit
+  Description:
+    - '&7Garante imunidade total contra'
+    - '&7ataques de stomp do kit Stomper.'
+    - ' '
+    - '&eDica: Você também pode segurar SHIFT'
+    - '&epara bloquear stomps sem este anti-kit!'
+
+# Configurações de mensagens específicas deste anti-kit
+Messages:
+  Blocked: '%prefix% &7Seu &bAnti-Stomper &7bloqueou o ataque de stomp!'
+  Selected: '%prefix% &7Você ativou &bAnti-Stomper&7. Você está imune a stomps!'
+  Removed: '%prefix% &7Você desativou &bAnti-Stomper&7.'
+
+# Efeitos visuais quando o anti-kit bloqueia um ataque
+Effects:
+  Sound:
+    Sound: ITEM_SHIELD_BLOCK
+    Pitch: 1
+    Enabled: true
+  Particles:
+    Enabled: true
