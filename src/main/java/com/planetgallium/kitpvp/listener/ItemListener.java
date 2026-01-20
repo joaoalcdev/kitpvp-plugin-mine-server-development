@@ -212,22 +212,6 @@ public class ItemListener implements Listener {
 		useBuiltInAbilityItem(e, p, p, abilityItem, "Kangaroo");
 	}
 
-	private void stomperAbility(PlayerInteractEvent e, Player p, ItemStack abilityItem) {
-		// Get the direction the player is looking and add upward momentum
-		Vector direction = p.getLocation().getDirection();
-		double launchHeight = config.contains("Stomper.LaunchHeight") ? 
-				config.getDouble("Stomper.LaunchHeight") : 3.5;
-		
-		// Launch player up and slightly forward in the direction they're looking
-		Vector velocity = new Vector(direction.getX() * 0.5, launchHeight, direction.getZ() * 0.5);
-		p.setVelocity(velocity);
-		
-		// Reset fall distance so the stomp damage calculation starts fresh
-		p.setFallDistance(0);
-
-		useBuiltInAbilityItem(e, p, p, abilityItem, "Stomper");
-	}
-
 	private void soldierAbility(PlayerInteractEvent e, Player p, ItemStack abilityItem) {
 		Snowball ammo = p.launchProjectile(Snowball.class);
 		ammo.setCustomName("bullet");
