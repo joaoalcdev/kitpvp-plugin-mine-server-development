@@ -111,14 +111,3 @@ Abilities:
       Sound: ENDERMAN_TELEPORT
       Pitch: 1
       Enabled: true
-  Stomper:
-    Item:
-      Name: '&aLauncher &7(Right Click)'
-      Amount: 5
-    Message:
-      Message: '%prefix% &7You launched into the air!'
-      Enabled: true
-    Sound:
-      Sound: BAT_TAKEOFF
-      Pitch: 1
-      Enabled: true

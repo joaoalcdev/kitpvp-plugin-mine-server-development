@@ -175,8 +175,6 @@ Arenas:
 Stomper:
   Radius: 5.0
   DamageMultiplier: 1.0
-  CancelFallDamage: true
-  LaunchHeight: 3.5
   Message: '%prefix% &7Você stompou &b%count% &7jogador(es) causando &c%damage% &7de dano!'
   AntiKitMessage: '%prefix% &7Seu &bAnti-Stomper &7bloqueou o ataque de stomp!'
   SneakBlockMessage: '%prefix% &7Você bloqueou o stomp agachando!'
